@@ -1,0 +1,23 @@
+{
+  "package": "@examples/ledger",
+  "imports": [
+    {
+      "path": ".",
+      "mode": "import"
+    },
+    {
+      "path": ".",
+      "mode": "require"
+    },
+    {
+      "path": "./format",
+      "mode": "import"
+    }
+  ],
+  "types": [
+    "."
+  ],
+  "bins": [
+    "ledger"
+  ]
+}

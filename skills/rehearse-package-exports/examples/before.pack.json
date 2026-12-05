@@ -1,0 +1,38 @@
+[
+  {
+    "name": "@examples/ledger",
+    "version": "1.2.0",
+    "files": [
+      {
+        "path": "package.json",
+        "size": 80,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.d.ts",
+        "size": 80,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.mjs",
+        "size": 80,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.cjs",
+        "size": 80,
+        "mode": 420
+      },
+      {
+        "path": "dist/format.mjs",
+        "size": 80,
+        "mode": 420
+      },
+      {
+        "path": "bin/ledger.cjs",
+        "size": 80,
+        "mode": 420
+      }
+    ]
+  }
+]
